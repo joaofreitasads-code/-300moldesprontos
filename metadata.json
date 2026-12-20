@@ -1,0 +1,6 @@
+{
+  "name": "FeltProfit MasterKit",
+  "description": "Mais de 300 moldes imprimíveis de livros sensoriais em feltro, curso em vídeo passo a passo, 10 planos de livros prontos e sistema de vendas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
